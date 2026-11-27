@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Formulário de cadastro</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="pagina">
+    <div class="cabecalho">
+      <p class="sobretitulo">FORMULÁRIO ESTILIZADO</p>
+      <h1>Formulário de cadastro</h1>
+      <p>Preencha os campos abaixo para realizar seu cadastro.</p>
+    </div>
+
+    <form>
+      <input type="hidden" name="codigo-exemplo" value="cadastro-escolar">
+
+      <fieldset>
+        <legend>Dados pessoais</legend>
+        <div class="grupo-campos">
+          <div class="campo">
+            <label for="nome">Nome completo</label>
+            <input type="text" id="nome" name="nome" placeholder="Ex.: Ana Silva" autocomplete="name">
+          </div>
+          <div class="campo">
+            <label for="senha">Senha de exemplo</label>
+            <input type="password" id="senha" name="senha" placeholder="Digite uma senha">
+          </div>
+          <div class="campo">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" placeholder="nome@exemplo.com">
+          </div>
+          <div class="campo">
+            <label for="telefone">Telefone</label>
+            <input type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000">
+          </div>
+          <div class="campo">
+            <label for="idade">Idade</label>
+            <input type="number" id="idade" name="idade" min="1" max="120" placeholder="18">
+          </div>
+          <div class="campo">
+            <label for="nascimento">Data de nascimento</label>
+            <input type="date" id="nascimento" name="nascimento">
+          </div>
+          <div class="campo">
+            <label for="horario">Horário preferido para contato</label>
+            <input type="time" id="horario" name="horario">
+          </div>
+          <div class="campo">
+            <label for="mes">Mês de início</label>
+            <input type="month" id="mes" name="mes">
+          </div>
+          <div class="campo">
+            <label for="semana">Semana de início</label>
+            <input type="week" id="semana" name="semana">
+          </div>
+          <div class="campo">
+            <label for="data-hora">Data e horário para contato</label>
+            <input type="datetime-local" id="data-hora" name="data-hora">
+          </div>
+          <div class="campo">
+            <label for="site">Site ou portfólio</label>
+            <input type="url" id="site" name="site" placeholder="https://exemplo.com">
+          </div>
+          <div class="campo">
+            <label for="busca">Buscar uma área de interesse</label>
+            <input type="search" id="busca" name="busca" list="areas" placeholder="Digite ou escolha">
+            <datalist id="areas">
+              <option value="Tecnologia">
+              <option value="Arte">
+              <option value="Educação">
+              <option value="Ciências">
+            </datalist>
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Preferências</legend>
+        <div class="campo">
+          <span class="rotulo">Forma de contato preferida</span>
+          <div class="opcoes">
+            <label><input type="radio" name="contato" value="email"> E-mail</label>
+            <label><input type="radio" name="contato" value="telefone"> Telefone</label>
+            <label><input type="radio" name="contato" value="mensagem"> Mensagem</label>
+          </div>
+        </div>
+        <div class="campo">
+          <span class="rotulo">Assuntos de interesse</span>
+          <div class="opcoes">
+            <label><input type="checkbox" name="interesse" value="noticias"> Notícias</label>
+            <label><input type="checkbox" name="interesse" value="eventos"> Eventos</label>
+            <label><input type="checkbox" name="interesse" value="novidades"> Novidades</label>
+          </div>
+        </div>
+        <div class="grupo-campos">
+          <div class="campo">
+            <label for="estado">Estado</label>
+            <select id="estado" name="estado">
+              <option value="">Selecione uma opção</option>
+              <optgroup label="Região Sudeste">
+                <option value="sp">São Paulo</option>
+                <option value="rj">Rio de Janeiro</option>
+                <option value="mg">Minas Gerais</option>
+              </optgroup>
+              <optgroup label="Outros estados">
+                <option value="pr">Paraná</option>
+                <option value="ba">Bahia</option>
+                <option value="outro">Outro</option>
+              </optgroup>
+            </select>
+          </div>
+          <div class="campo">
+            <label for="cor">Cor favorita</label>
+            <input type="color" id="cor" name="cor" value="#4f76c7">
+          </div>
+          <div class="campo">
+            <label for="nivel">Nível de interesse: <output id="nivel-valor">5</output></label>
+            <input type="range" id="nivel" name="nivel" min="0" max="10" value="5" oninput="document.getElementById('nivel-valor').value=this.value">
+          </div>
+          <div class="campo">
+            <label for="arquivo">Escolher um arquivo</label>
+            <input type="file" id="arquivo" name="arquivo">
+          </div>
+        </div>
+        <div class="campo">
+          <label for="mensagem">Observações</label>
+          <textarea id="mensagem" name="mensagem" rows="4" placeholder="Escreva uma observação de exemplo"></textarea>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Ações do formulário</legend>
+        <div class="botoes">
+          <button type="button" onclick="alert('Parabéns! Você concluiu o formulário!')">Clique aqui</button>
+          <input type="button" value="Exibir uma dica" onclick="alert('Confira seus dados antes de finalizar!')">
+          <input type="submit" value="Enviar">
+          <input type="reset" value="Limpar">
+          <input class="botao-imagem" type="image" src="https://images.icon-icons.com/1144/PNG/512/rightarrow_80815.png" alt="Seta para a direita">
+        </div>
+      </fieldset>
+    </form>
+
+    <div class="rodape">Página acadêmica · Formulários HTML e CSS</div>
+  </div>
+</body>
+</html>
